@@ -3,3 +3,7 @@ def fun1():
 
 def fun2():
     print("This is function 2")
+
+def fun3():
+    print("This is function 3")
+    
