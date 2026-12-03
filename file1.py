@@ -9,3 +9,7 @@ def fun4():
 
 def fun5():
     print("This is function 5")
+
+def fun3():
+    print("This is function 3")
+
